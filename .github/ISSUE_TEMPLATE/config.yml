@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Heads up — this project is paused
+    url: https://github.com/lucasdcanova/SeemsSmartToMe#status-and-intent
+    about: SeemsSmartToMe is an R&D side experiment, paused since September 2025. Issues may not be reviewed. See the README for status before opening one.
